@@ -1,0 +1,129 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Employee Management System</title>
+
+    <style>
+        /* Universal Selector */
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
+
+        /* Element Selector */
+        body {
+            font-family: Arial, sans-serif;
+            background-color: #eef2f7;
+            padding: 30px;
+        }
+
+        /* ID Selector */
+        #heading {
+            text-align: center;
+            color: white;
+            background-color: #1e3a5f;
+            padding: 20px;
+            margin-bottom: 25px;
+            border-radius: 8px;
+        }
+
+        /* Class Selector */
+        .employee-table {
+            width: 100%;
+            border-collapse: collapse;
+            background-color: white;
+        }
+
+        .employee-table th {
+            background-color: #2874a6;
+            color: white;
+            padding: 15px;
+        }
+
+        .employee-table td {
+            padding: 12px;
+            text-align: center;
+            border: 1px solid #ccc;
+        }
+
+        .employee-table tr:nth-child(even) {
+            background-color: #eaf2f8;
+        }
+
+        /* Group Selector */
+        h2, p {
+            text-align: center;
+            color: #1e3a5f;
+            margin-bottom: 15px;
+        }
+
+        /* Class Selector */
+        .footer {
+            text-align: center;
+            margin-top: 25px;
+            color: #555;
+            font-size: 14px;
+        }
+    </style>
+</head>
+
+<body>
+
+    <h1 id="heading">Employee Management System</h1>
+
+    <h2>Employee Information</h2>
+
+    <p>Details of employees working in our company</p>
+
+    <table class="employee-table">
+
+        <tr>
+            <th>Employee ID</th>
+            <th>Employee Name</th>
+            <th>Designation</th>
+            <th>Department</th>
+            <th>Salary</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>Rahul</td>
+            <td>Manager</td>
+            <td>HR</td>
+            <td>50000</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Priya</td>
+            <td>Developer</td>
+            <td>IT</td>
+            <td>45000</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Arjun</td>
+            <td>Designer</td>
+            <td>Design</td>
+            <td>40000</td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Sneha</td>
+            <td>Accountant</td>
+            <td>Finance</td>
+            <td>42000</td>
+        </tr>
+
+    </table>
+
+    <div class="footer">
+        <p>Employee Management System | Company Records</p>
+    </div>
+
+</body>
+</html>
